@@ -13,6 +13,7 @@ If I give you 500 webpages, each 100MB large, how would you scan through and fin
 
 * https://sites.google.com/site/steveyegge2/five-essential-phone-screen-questions
 
+***
 
 ### Compilers and Programming Languages
 
@@ -35,3 +36,6 @@ Please teach me (a non-technical person) how operating systems work including sc
 Please teach me (a non-technical person) how databases work with a focus on the specific data structures and algorithms used for indexing and efficient fetching. 
 
 * http://coding-geek.com/how-databases-work/
+
+
+### Networks and Cryptography/Security
