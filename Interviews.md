@@ -15,7 +15,7 @@ If I give you 500 webpages, each 100MB large, how would you scan through and fin
 
 ***
 
-### Compilers and Programming Languages
+### Compilers and Functional Programming
 
 Please teach me (a non-technical person) why it is important to understand how compilers work and how they work including the type checking and evaluation stages. Bonus points if you can explain how type theory evolved from set theory. 
 
@@ -24,12 +24,13 @@ Please teach me (a non-technical person) why it is important to understand how c
 
 * https://sites.google.com/site/steveyegge2/tour-de-babel
 
+***
 
 ### Operating Systems and Systems Programming
 
 Please teach me (a non-technical person) how operating systems work including scheduling, memory/space management, and system calls and security. 
 
-
+***
 
 ### Databases and Data Structures
 
@@ -37,5 +38,11 @@ Please teach me (a non-technical person) how databases work with a focus on the 
 
 * http://coding-geek.com/how-databases-work/
 
+***
 
 ### Networks and Cryptography/Security
+
+***
+
+### Algorithms and Discrete Maths
+
