@@ -19,7 +19,7 @@ If I give you 500 webpages, each 100MB large, how would you scan through and fin
 Please teach me (a non-technical person) why it is important to understand how compilers work and how they work including the type checking and evaluation stages. 
 
 > "If you don't know how compilers work, then you don't know how computers work. If you're not 100% sure whether you know how compilers work, then you don't know how they work."
-- http://steve-yegge.blogspot.hk/2007/06/rich-programmer-food.html
+> http://steve-yegge.blogspot.hk/2007/06/rich-programmer-food.html
 
 * https://sites.google.com/site/steveyegge2/tour-de-babel
 
@@ -34,4 +34,4 @@ Please teach me (a non-technical person) how operating systems work including sc
 
 Please teach me (a non-technical person) how databases work with a focus on the specific data structures and algorithms used for indexing and efficient fetching. 
 
-http://coding-geek.com/how-databases-work/
+* http://coding-geek.com/how-databases-work/
